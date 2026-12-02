@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS",
+  "description": "CareerOS – Your Personal AI Career Companion. From Career Confusion to Career Clarity: one connected student platform uniting discovery, roadmaps, skill gaps, projects, identity, opportunities, and an AI Career Agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
